@@ -1,0 +1,8 @@
+JOB POSTING MANAGEMENT
+
+Features:
+1. Add new job openings
+2. Specify job roles
+3. Set salary packages
+4. Define eligibility criteria
+5. View available job opportunities
