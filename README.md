@@ -1,4 +1,4 @@
-# Placement Management System
+# Placement Management System - Company Jobs
 
 A software project designed to manage college placement activities.
 
