@@ -1,0 +1,5 @@
+Placement Management System - Notifications
+
+1. New job opportunities will be announced.
+2. Students will receive application status updates.
+3. Important placement deadlines will be notified.
