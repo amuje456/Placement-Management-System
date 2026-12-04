@@ -1,0 +1,8 @@
+STUDENT REGISTRATION MODULE
+
+Features:
+1. Student ID generation
+2. Student name registration
+3. Department selection
+4. Email registration
+5. CGPA recording
