@@ -1,0 +1,6 @@
+Placement Application Module
+
+Application ID: 501
+Student ID: 101
+Company: Infosys
+Application Status: Submitted
