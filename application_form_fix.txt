@@ -1,0 +1,12 @@
+APPLICATION FORM DEFECT CORRECTION
+
+Defect:
+The application form accepted submissions without checking
+whether mandatory fields were completed.
+
+Correction:
+Validate student ID, company ID and required details
+before accepting an application.
+
+Result:
+Incomplete application forms are rejected.
