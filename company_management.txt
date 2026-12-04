@@ -1,0 +1,8 @@
+COMPANY MANAGEMENT MODULE
+
+Features:
+1. Register new companies
+2. Update company details
+3. View registered companies
+4. Manage company profiles
+5. Maintain company records

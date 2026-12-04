@@ -1,4 +1,6 @@
-# Placement Management System - Student Profile
+# Placement Management System
+
+## Student Profile and Company Job Management
 
 A software project designed to manage college placement activities.
 
