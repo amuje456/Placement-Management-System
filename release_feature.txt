@@ -1,0 +1,6 @@
+Placement Management System - Version 1.1.0
+
+New Features:
+1. Improved student placement notifications.
+2. Enhanced application status tracking.
+3. Updated placement management documentation.
