@@ -1,0 +1,4 @@
+Git Restore Demonstration
+
+Original content:
+This is the original content of the file.
