@@ -1,3 +1,0 @@
-Git Revert Demonstration
-
-This file demonstrates the git revert command.
