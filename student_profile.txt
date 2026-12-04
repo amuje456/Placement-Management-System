@@ -1,0 +1,8 @@
+STUDENT PROFILE MANAGEMENT
+
+Features:
+1. View student profile
+2. Update personal information
+3. Update academic details
+4. View placement eligibility
+5. Maintain student records
