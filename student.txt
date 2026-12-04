@@ -3,5 +3,18 @@ Student Management Module
 Student ID: 101
 Name: Rahul
 Department: CSE
+
+Academic Details
+
 CGPA: 8.5
+Semester: 3
+Course: Computer Science
+
+Contact Details
+
+Email: rahul@example.com
+Phone: 9876543210
+
+Placement Details
+
 Eligibility Status: Pending
