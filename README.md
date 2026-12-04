@@ -11,3 +11,9 @@ A software project designed to manage college placement activities.
 
 ## Objective
 To simplify and organize the college placement process.
+
+## Latest Development Updates
+
+- Development branch created and published.
+- Notification management feature introduced.
+- Remote synchronization configured successfully.
