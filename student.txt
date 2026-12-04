@@ -17,4 +17,4 @@ Phone: 9876543210
 
 Placement Details
 
-Eligibility Status: Pending
+Eligibility Status: Eligible
