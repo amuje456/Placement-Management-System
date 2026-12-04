@@ -1,0 +1,6 @@
+Company Management Module
+
+Company Name: Infosys
+Job Role: Software Developer
+Package: 6 LPA
+Location: Bangalore
