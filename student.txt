@@ -1,0 +1,7 @@
+Student Management Module
+
+Student ID: 101
+Name: Rahul
+Department: CSE
+CGPA: 8.5
+Eligibility Status: Pending
